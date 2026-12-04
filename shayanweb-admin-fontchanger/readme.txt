@@ -2,8 +2,8 @@
 Contributors: shayanfp
 Tags: fonts, admin, wp-admin
 Requires at least: 5.2
-Tested up to: 7.0
-Stable tag: 1.12
+Tested up to: 7.1.5
+Stable tag: 1.13
 Requires PHP: 5.6
 Donate link: https://ShayanWeb.com/
 License: GPLv2 or later
@@ -60,6 +60,10 @@ We highly recommend using your WordPress theme settings to do that. But if your 
 2. Plugin settings interface
 
 == Changelog ==
+
+= 1.13 - 2026-12-03 =
+* Improvement: Preserved default monospace font for code elements (`code`, `pre`, `kbd`, `samp`) in the WordPress admin for better readability.
+* WordPress 7.1.5 Compatibility Check.
 
 = 1.12 - 2026-06-03 =
 * Fix: Resolved font loading issues in the Gutenberg block editor (iframe) to ensure full compatibility with WordPress 7.0.
