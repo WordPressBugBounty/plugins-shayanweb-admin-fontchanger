@@ -2,8 +2,8 @@
 Contributors: shayanfp
 Tags: fonts, admin, wp-admin
 Requires at least: 5.2
-Tested up to: 7.1.5
-Stable tag: 1.13
+Tested up to: 7.2
+Stable tag: 1.13.1
 Requires PHP: 5.6
 Donate link: https://ShayanWeb.com/
 License: GPLv2 or later
@@ -60,6 +60,10 @@ We highly recommend using your WordPress theme settings to do that. But if your 
 2. Plugin settings interface
 
 == Changelog ==
+
+= 1.13.1 - 2026-12-10 =
+* Improvement: Fixed font styling for Elementor's new MUI Top Bar, tooltips, and menu items in the editor.
+* WordPress 7.2 Compatibility Check.
 
 = 1.13 - 2026-12-03 =
 * Improvement: Preserved default monospace font for code elements (`code`, `pre`, `kbd`, `samp`) in the WordPress admin for better readability.

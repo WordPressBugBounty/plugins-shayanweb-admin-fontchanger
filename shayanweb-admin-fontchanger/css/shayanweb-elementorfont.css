@@ -4,5 +4,9 @@ By: https://ShayanWeb.com/ - Shayan Farhang Pazhooh
 .elementor-panel,body,.elementor-safe-mode-toast,.elementor-button,
 .elementor-panel .elementor-panel-scheme-buttons .elementor-button,
 .e-global__confirm-input-wrapper input, input,#elementor-panel-elements-search-input,
-.elementor-templates-modal .dialog-widget-content,{font-family:ShayanWeb-Font!important}
+.elementor-templates-modal .dialog-widget-content,
+.MuiToolbar-root, .MuiToolbar-root :not(i),
+.MuiTypography-root, .MuiTooltip-tooltip,
+.MuiListItemText-root, .MuiListItemText-primary,
+.MuiMenuItem-root, .MuiInputBase-root{font-family:ShayanWeb-Font!important}
 .elementor-loading-title{font-size:16px!important;letter-spacing:unset!important}
